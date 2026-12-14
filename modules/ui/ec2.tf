@@ -118,6 +118,7 @@ resource "aws_lb_listener" "this" {
   port              = "443"
   protocol          = "HTTPS"
 
+  ssl_policy      = var.alb_ssl_policy
   certificate_arn = var.certificate_arn
 
   dynamic "default_action" {
