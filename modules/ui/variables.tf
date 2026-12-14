@@ -127,6 +127,12 @@ variable "alb_internal" {
   default     = false
 }
 
+variable "alb_ssl_policy" {
+  type        = string
+  description = "SSL policy of the load balancer listener"
+  default     = null
+}
+
 variable "authenticate_with_cognito" {
   type        = bool
   description = "Enable ALB Cognito authentication"

@@ -120,6 +120,12 @@ variable "ui_alb_internal" {
   default     = false
 }
 
+variable "ui_alb_ssl_policy" {
+  type        = string
+  description = "SSL policy of the UI load balancer listener"
+  default     = null
+}
+
 # variables from infra project that defines the VPC we will deploy to
 
 variable "subnet1_id" {

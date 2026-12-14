@@ -66,6 +66,7 @@ module "metaflow-ui" {
   ui_backend_container_image      = local.metadata_service_container_image
   ui_static_container_image       = local.ui_static_container_image
   alb_internal                    = var.ui_alb_internal
+  alb_ssl_policy                  = var.ui_alb_ssl_policy
   ui_allow_list                   = var.ui_allow_list
   authenticate_with_cognito       = var.authenticate_with_cognito
   cognito                         = var.cognito
